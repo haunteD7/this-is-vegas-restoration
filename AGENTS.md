@@ -2,7 +2,10 @@
 
 ## Source of truth
 
-- `docs/project-status.md` is the source of truth for the current state.
+- `docs/project-status.md` is the source of truth for the current state and next action.
+- `docs/goal-and-scope.md` defines the project's practical goal and boundaries.
+- `docs/research-log.md` records findings; `docs/change-log.md` records artifact changes.
+- Current documentation and new reports are written in English; historical documents retain their original language under `docs/archive/`.
 - `local/ghidra/` contains the one canonical active Ghidra project.
 - `local/snapshots/` is historical and immutable. Do not edit a snapshot in place.
 - `research/retail/` contains accepted research artifacts and reproducible scripts.

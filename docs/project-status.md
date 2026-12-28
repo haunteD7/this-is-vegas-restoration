@@ -3,38 +3,38 @@
 **Status:** reviewed
 **Last curated:** 2026-12-28
 
-## Canonical artifacts
+## Goal
 
-- Active Ghidra project: `local/ghidra/vegas_ghidra_project.gpr` and `local/ghidra/vegas_ghidra_project.rep/`.
-- Research exports: `research/retail/exports/`.
-- Reusable scripts: `research/retail/scripts/`.
-- Snapshot inventory: `manifests/snapshot-manifest.csv`.
+Reach the original *This Is Vegas* main menu in the recovered Xbox 360 build, if the surviving files and tools allow it. The menu must actually appear and respond to input. The project is not trying to reconstruct a complete source tree or fully decompile the game. See [goal and scope](goal-and-scope.md).
 
-The active Ghidra project was previously named `vegas_recomp_2`. The older `vegas` project is retained under `local/snapshots/legacy_vegas_ghidra_project/` and is not the active project.
+## Current state
 
-## Build state
+- **The game has not been confirmed to run.** The archived launch investigation did not start an emulator or the game. Emulator compatibility with this build and the first runtime failure are unknown.
+- The Retail image is `local/build/07.23.2009_vegas_teambuild/VegasGame-Retail.exe`. It is an Xbox 360 XEX2 image despite its `.exe` extension.
+- The Retail PDB identity was matched to the executable. Public symbols and a bounded subset of type/signature metadata were imported into Ghidra; the import was partial and does not establish that all types or ABIs are correct.
+- The archived launch investigation reports `Engine/Config/Xenon/Cooked/Coalesced.ini`, `vegasGame/Content/FNameTable.xxx`, `Engine.xxx`, and `VegasGame.xxx` as entirely zero-filled. This makes them likely blockers, but does not establish which file the game requests first.
+- `VegasGame-DevUnOptimized.exe` is a non-zero XEX2 image that may be useful for comparison. `VegasGame-DevUnOptimized.pdb` is 166,571,008 bytes and was checked to be entirely zero-filled; it is not usable debug data as-is.
+- Other non-zero content files have not all been validated. Non-zero does not mean complete or compatible.
 
-The recovered Xbox 360 build is partial and is not expected to run in its current state. The build contains a surviving Retail XEX and PDB, a surviving DevUnOptimized XEX and PDB, and many zero-filled or missing resources. A non-zero file is only a candidate for inspection; it is not proof of validity.
+## Relevant prior analysis
 
-The original build layout is preserved under `local/build/07.23.2009_vegas_teambuild/`. The publication archives and metadata are under `local/source/`.
+The canonical Ghidra project is `local/ghidra/vegas_ghidra_project.gpr` with its matching `.rep/` directory. It contains analysis of the Retail program, including partial PDB import, save/restore helper models, selected startup-body and ABI work, `GEngineLoop` typing, and a TLS investigation. These changes apply to the Ghidra analysis database only; the game executable and resources were not patched.
 
-## Reverse-engineering state
+Exports under `research/retail/exports/` preserve individual stages. Their directory names do not by themselves indicate which result is current or most trustworthy; use the linked report and its limitations. The canonical project was not yet reopened and verified after the filesystem reorganization. Do not assume it is healthy solely because snapshots and exports exist.
 
-The Retail program has been analyzed in Ghidra using the recovered executable and available PDB data. Current exports cover startup, ABI, app initialization, and TLS-related repair/audit stages. These are decompiler exports and audit artifacts, not a reconstructed C++ project.
+## Next action
 
-The most recent research stage represented by the exported material is the TLS audit. Individual export directories retain their historical names for provenance; do not infer that every directory is current merely from its date or name.
+Prepare an isolated copy of the recovered build, select and record an Xbox 360 emulator version, verify that the emulator starts and logs, then attempt one unmodified Retail launch. Save the first complete diagnostic log and classify the first failure before making game changes. Do not start with broad decompilation or guessed resource patches.
 
-## Known limitations
+If no compatible emulator is available or the build cannot proceed because required zero-filled resources have no compatible surviving copy, record that blocker and the evidence. A reproducible diagnosis is useful, but it is not a successful menu launch.
 
-- The recovered content is incomplete and contains many zero-filled files.
-- Ghidra function boundaries, ABI details, types, exception handling, and decompiler output still require validation.
-- Snapshot GZF files are program snapshots, not textual diffs. They may contain loaded game data.
-- Some historical scripts contain absolute paths from the original workspace and must be reviewed before reuse.
-- The renamed canonical Ghidra project has not yet been opened and verified after the filesystem reorganization.
+## Documentation map
 
-## Next actions
+- [Goal and scope](goal-and-scope.md) — what success means and what is out of scope.
+- [Workflow](workflow.md) — one research cycle, runtime testing, and AI-use rules.
+- [Research log](research-log.md) — questions, evidence, and conclusions.
+- [Change log](change-log.md) — changes to artifacts and Ghidra analysis.
+- [Decisions](decisions.md) — stable project choices.
+- `research/retail/exports/` — detailed analysis outputs; `manifests/snapshot-manifest.csv` — recorded Ghidra snapshots.
 
-- Open and verify `local/ghidra/vegas_ghidra_project.gpr` in Ghidra while it is closed elsewhere.
-- Verify that the canonical program and latest analysis are present.
-- Add SHA-256 values for local snapshots to `manifests/snapshot-manifest.csv`.
-- Decide whether snapshots will be shared through private Git LFS, GitHub Releases, or a separate archive.
+See [change log](change-log.md) for documentation updates made with this status revision.
