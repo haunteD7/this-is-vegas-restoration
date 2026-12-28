@@ -1,0 +1,5 @@
+address,name,current_body_bytes,pdb_applied,status,warning
+0x82e026c0,Function_82E026C0,8,false,blocked,suspected_truncation_at_noreturn_helper
+0x831ee448,FUN_831ee448,4,false,blocked,noreturn_metadata_but_only_one_register_store_decoded
+0x82430068,FUN_82430068,28,false,provisional,indirect_tail_call_and_unverified_prototype
+0x82430090,Function_82430090,8,false,blocked,suspected_truncation_at_neighboring_helper

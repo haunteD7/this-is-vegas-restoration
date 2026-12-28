@@ -1,0 +1,11 @@
+Read-only ABI verification.
+82432148 BODY=1488 OVERLAPS=0 SIGNATURE=sdword __stdcall ?PreInit@FEngineLoop@@QAAHPB_W@Z(wchar16 * command_line)
+82432930 BODY=2068 OVERLAPS=0 SIGNATURE=sdword __stdcall ?Init@FEngineLoop@@QAAHXZ(void)
+82433d10 BODY=1252 OVERLAPS=0 SIGNATURE=void __stdcall ?Tick@FEngineLoop@@QAAXXZ(void)
+82433538 BODY=1280 OVERLAPS=0 SIGNATURE=void __stdcall ?Exit@FEngineLoop@@QAAXXZ(void)
+824387d0 BODY=820 OVERLAPS=0 SIGNATURE=undefined startup_824387D0(void)
+82438de0 BODY=992 OVERLAPS=0 SIGNATURE=undefined main(void)
+UNCHANGED_INSTRUCTION_WORDS=1975
+HELPERS_OK=72
+UNSAVED=false
+PACKED_PROGRAM=/home/user/Downloads/this-is-vegas-partially-recovered-x360-build-2009.07.23/07.23.2009_vegas_teambuild/backups/retail_after_engine_abi_20261228_0136/VegasGame-Retail.analyzed.gzf

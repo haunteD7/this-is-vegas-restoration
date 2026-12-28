@@ -1,0 +1,11 @@
+PDB-bounded reachable bodies; preserve all other existing function bodies.
+CHECKPOINT=/backup_before_startup_bodies_1798407686923/VegasGame-Retail.exe
+PILOT 82430090 before=8 after=288 pdb_length=328 other_bodies_preserved=1 disassembly_seeds=1 blocked_data_words=0 body=[[82430090, 824301af]]
+PILOT 82431918 before=8 after=304 pdb_length=456 other_bodies_preserved=4 disassembly_seeds=1 blocked_data_words=0 body=[[82431918, 82431a47]]
+PILOT 82431c78 before=236 after=236 pdb_length=504 other_bodies_preserved=6 disassembly_seeds=0 blocked_data_words=0 body=[[82431c78, 82431d63]]
+PILOT 82432148 before=8 after=1488 pdb_length=2016 other_bodies_preserved=13 disassembly_seeds=0 blocked_data_words=0 body=[[82432148, 82432717]]
+PILOT 82432930 before=8 after=2068 pdb_length=3068 other_bodies_preserved=25 disassembly_seeds=0 blocked_data_words=0 body=[[82432930, 82433143]]
+PILOT 82433538 before=16 after=1280 pdb_length=2000 other_bodies_preserved=18 disassembly_seeds=1 blocked_data_words=0 body=[[82433538, 82433a37]]
+PILOT 82433d10 before=8 after=1252 pdb_length=1560 other_bodies_preserved=7 disassembly_seeds=0 blocked_data_words=0 body=[[82433d10, 824341f3]]
+PILOT 82e026c0 before=8 after=440 pdb_length=476 other_bodies_preserved=1 disassembly_seeds=1 blocked_data_words=0 body=[[82e026c0, 82e02877]]
+TRANSACTION_COMMITTED=true

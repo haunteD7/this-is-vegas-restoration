@@ -1,0 +1,11 @@
+Read-only verification after appInit/global repair.
+8244c0e8 BODY=1788 OVERLAPS=0
+82432148 BODY=1488 OVERLAPS=0
+82432930 BODY=2068 OVERLAPS=0
+82433d10 BODY=1252 OVERLAPS=0
+82433538 BODY=1280 OVERLAPS=0
+824387d0 BODY=820 OVERLAPS=0
+GLOBAL_TYPE=/XEX/PDB/FEngineLoop__TPI_000520C3 LENGTH=40
+HELPERS_OK=72
+UNSAVED=false
+PACKED_PROGRAM=/home/user/Downloads/this-is-vegas-partially-recovered-x360-build-2009.07.23/07.23.2009_vegas_teambuild/backups/retail_after_appinit_global_20261228/VegasGame-Retail.analyzed.gzf

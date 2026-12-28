@@ -1,0 +1,6 @@
+Read-only verification after main repair.
+824387d0 BODY=820 OVERLAPS=0
+82438de0 BODY=992 OVERLAPS=0
+HELPERS_OK=72
+FUNCTIONS=82729
+UNSAVED=false

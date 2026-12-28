@@ -1,0 +1,25 @@
+Read-only entry register frontier. Stop at first read, write, opaque call, or body boundary on each path. Verified save helpers treated as transparent for r3/r4 only. Raw instruction p-code, not decompiler prototype inference.
+FUNCTION=82432148 REGISTER=r3
+READ 82432170 or r30,r3,r3
+FUNCTION=82432148 REGISTER=r4
+KILL 82432174 subi r4,r9,0x6410
+FUNCTION=82432930 REGISTER=r3
+KILL 82432950 addi r3,r31,0x80
+FUNCTION=82432930 REGISTER=r4
+OPAQUE_CALL 82432954 bl 0x82431e78
+FUNCTION=82433d10 REGISTER=r3
+KILL 82433d48 li r3,-0x1
+KILL 82433d54 lwz r3,-0xb8(r23)
+FUNCTION=82433d10 REGISTER=r4
+OPAQUE_CALL 82433d4c bl 0x82e02b40
+OPAQUE_CALL 82433d64 bctrl
+FUNCTION=82433538 REGISTER=r3
+KILL 824338e8 lwz r3,0x678(r29)
+KILL 82433914 lwz r3,-0x2b70(r30)
+KILL 82433644 addi r3,r31,0x50
+KILL 824335f0 rlwinm r3,r5,0x1b,0x1d,0x1d
+FUNCTION=82433538 REGISTER=r4
+KILL 824338ec li r4,0x0
+OPAQUE_CALL 82433924 bctrl
+KILL 8243363c or r4,r27,r27
+KILL 824335ec mfcr r4

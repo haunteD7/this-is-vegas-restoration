@@ -1,0 +1,10 @@
+address,name,signature,body_bytes,instruction_bytes,overlapping_other_functions,decompiled,c_lines,warning_lines,file
+82e026c0,"Function_82E026C0","undefined Function_82E026C0(void)",440,440,0,true,82,1,82e026c0.c
+82430068,"?KyFree@@YAXPAX@Z","undefined ?KyFree@@YAXPAX@Z(void)",28,28,0,true,10,2,82430068.c
+82430090,"?StaticClass@UMwyInputOperation@@SAPAVUClass@@XZ","UClass__TPI_00011DC3 * __stdcall ?StaticClass@UMwyInputOperation@@SAPAVUClass@@XZ(void)",288,288,0,true,56,2,82430090.c
+82431918,"?GetNonNativeStartupPackageNames@@YAXAAV?$TArray@VFString@@$07@@PB_W@Z","undefined ?GetNonNativeStartupPackageNames@@YAXAAV?$TArray@VFString@@$07@@PB_W@Z(void)",304,304,0,true,50,1,82431918.c
+82431c78,"?GetStartupMap@@YA?AVFString@@XZ","undefined ?GetStartupMap@@YA?AVFString@@XZ(void)",236,236,0,true,25,1,82431c78.c
+82432148,"?PreInit@FEngineLoop@@QAAHPB_W@Z","sdword __stdcall ?PreInit@FEngineLoop@@QAAHPB_W@Z(FEngineLoop__TPI_000520C3 * this_ptr, wchar16 * param_2)",1488,1488,0,true,189,1,82432148.c
+82432930,"?Init@FEngineLoop@@QAAHXZ","sdword __stdcall ?Init@FEngineLoop@@QAAHXZ(FEngineLoop__TPI_000520C3 * this_ptr)",2068,2068,0,true,277,2,82432930.c
+82433538,"?Exit@FEngineLoop@@QAAXXZ","void __stdcall ?Exit@FEngineLoop@@QAAXXZ(FEngineLoop__TPI_000520C3 * this_ptr)",1280,1280,0,true,179,4,82433538.c
+82433d10,"?Tick@FEngineLoop@@QAAXXZ","void __stdcall ?Tick@FEngineLoop@@QAAXXZ(FEngineLoop__TPI_000520C3 * this_ptr)",1252,1252,0,true,150,1,82433d10.c

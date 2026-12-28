@@ -1,0 +1,11 @@
+Read-only validation after savegpr-only repair.
+Remaining restore/FPR repair and PDB-bounded body rebuilding NOT applied.
+SAVEGPR_STATE_OK: 18 helper entries, noreturn=false, expected callfixups.
+SAVEGPR_CALLS=23727 still_terminated=0
+82e026c0 body=8 decompile_completed=true message=
+82430090 body=8 decompile_completed=true message=
+82431c78 body=236 decompile_completed=true message=
+82432148 body=8 decompile_completed=true message=
+82432930 body=8 decompile_completed=true message=
+82433538 body=16 decompile_completed=true message=
+82433d10 body=8 decompile_completed=true message=

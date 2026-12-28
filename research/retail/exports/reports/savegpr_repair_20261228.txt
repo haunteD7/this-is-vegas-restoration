@@ -1,0 +1,18 @@
+Validated 18 register stores, LR store, and BLR against bytes and PDB labels.
+METADATA_CHECKPOINT=/backup_metadata_before_flow_1798407280186/VegasGame-Retail.exe
+Save helper callfixups installed: 18
+CALL_RETURN overrides removed: 23727
+Affected caller entries: 20282
+PILOT 82e026c0 bytes 8 -> 8 decoded=true
+PILOT 82430000 bytes 100 -> 100 decoded=true
+PILOT 82430090 bytes 8 -> 8 decoded=true
+PILOT 82431918 bytes 8 -> 8 decoded=true
+PILOT 82431c78 bytes 236 -> 236 decoded=true
+BODY_DEFERRED_OVERLAP 82432148
+PILOT 82432148 bytes 8 -> 8 decoded=true
+BODY_DEFERRED_OVERLAP 82432930
+PILOT 82432930 bytes 8 -> 8 decoded=true
+PILOT 82433538 bytes 8 -> 16 decoded=true
+BODY_DEFERRED_OVERLAP 82433d10
+PILOT 82433d10 bytes 8 -> 8 decoded=true
+TRANSACTION_COMMITTED=true

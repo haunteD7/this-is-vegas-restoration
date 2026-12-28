@@ -1,0 +1,79 @@
+PDB type records: 448384
+PDB complex type records: 67465
+PDB type definitions: 38460
+PDB forward declarations: 29005
+PDB resolved forwards: 22498
+PDB ambiguous forwards: 440
+PDB unresolved forwards: 6067
+PDB type candidates: 38460
+PDB reconstructed types: 34673
+PDB reconstructed structures: 20938
+PDB reconstructed unions: 2429
+PDB reconstructed enums: 11306
+PDB deferred types: 3787
+PDB resolved pointer records: 5641
+PDB composite identities created: 24137
+PDB incomplete composite identities: 770
+PDB reconstructed procedure types: 1061
+PDB deferred: Incomplete or empty enumerator list: 5
+PDB deferred: Invalid or unsupported array geometry: 41
+PDB deferred: Member exceeds composite bounds: 95
+PDB deferred: Nonzero union member offset: 139
+PDB deferred: Overlapping structure or base members: 1392
+PDB deferred: Procedure parameter count mismatch: 7
+PDB deferred: Union size exceeds largest member: 48
+PDB deferred: Unresolved by-value forward declaration: 1350
+PDB deferred: Unsupported bitfield base type: 12
+PDB deferred: Unsupported pointer mode: 586
+PDB deferred: Unsupported pointer representation: 61
+PDB deferred: Unsupported procedure calling convention: NEAR_FAST: 5
+PDB deferred: Unsupported virtual table pointer representation: 7
+PDB deferred: Virtual inheritance deferred: 39
+PDB persisted data types: 34673
+PDB deferred zero-sized data types: 0
+PDB modules with symbols: 2304
+PDB module symbol records: 672563
+PDB global procedures: 62157
+PDB local procedures: 5279
+PDB invalid procedure ranges: 0
+PDB ambiguous procedure addresses: 2442
+PDB unique mapped procedures: 50566
+PDB ordinary function types: 10398
+PDB member function types: 40168
+PDB unsupported function types: 0
+PDB exact existing function entries: 34645
+PDB missing exact function entries: 15921
+PDB created function: 82431918 ?GetNonNativeStartupPackageNames@@YAXAAV?$TArray@VFString@@$07@@PB_W@Z
+PDB created function: 82431c78 ?GetStartupMap@@YA?AVFString@@XZ
+PDB created function: 82432148 ?PreInit@FEngineLoop@@QAAHPB_W@Z
+PDB created function: 82432930 ?Init@FEngineLoop@@QAAHXZ
+PDB created function: 82433538 ?Exit@FEngineLoop@@QAAXXZ
+PDB created function: 82433d10 ?Tick@FEngineLoop@@QAAXXZ
+PDB created function: 82434328 FUN_82434328
+PDB created function: 82434340 FUN_82434340
+PDB function bodies inspected: 8
+PDB functions created: 8
+PDB function signature outcomes: {APPLIED=2048, NO_FUNCTION=880, PRESERVED=214, UNSUPPORTED_TYPE=612, UNSUPPORTED_ABI=510}
+PDB function signatures applied: 2048
+PDB signature entries deferred by limit: 46302
+PDB global data records: 8873
+PDB static data records: 7812
+PDB invalid data addresses: 20
+PDB repeated data identities: 41
+PDB unique data addresses: 16489
+PDB ambiguous data addresses: 109
+PDB mapped data candidates: 16380
+PDB applied global type: 82000794 XexExecutableModuleHandle
+PDB applied global type: 820007b8 XboxHardwareInfo
+PDB applied global type: 8200084c VdGpuClockInMHz
+PDB applied global type: 82000868 VdHSIOCalibrationLock
+PDB applied global type: 8200093c ExLoadedCommandLine
+PDB applied global type: 82005210 c_dwSystemVersion2411
+PDB applied global type: 8203d7ac XAudioDefaultEffectTableEntries
+PDB applied global type: 8203d7dc XAudioDefaultEffectTable
+PDB global inspection outcomes: {READY=406, PRESERVED=161, UNSUPPORTED_TYPE=1406, INVALID_RANGE=16, MISSING_SYMBOL=14391}
+PDB global types applied: 406
+PDB global applications deferred by limit: 0
+PDB globals skipped by size: 0
+METADATA_IMPORT_OK
+TRANSACTION_COMMITTED=true

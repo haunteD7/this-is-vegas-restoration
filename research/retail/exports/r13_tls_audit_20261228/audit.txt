@@ -1,0 +1,320 @@
+Read-only r13 and TLS symbol audit.
+SYMBOL=82000758 __imp__NetDll_ioctlsocket
+SYMBOL=82000758 __imp_NetDll_ioctlsocket
+SYMBOL=820007fc __imp_RtlSprintf
+SYMBOL=82000870 __imp__KeTlsGetValue
+SYMBOL=82000870 __imp_TlsGetValue
+SYMBOL=82000874 __imp__KeTlsSetValue
+SYMBOL=82000874 __imp_TlsSetValue
+SYMBOL=82000878 __imp__KeTlsAlloc
+SYMBOL=82000878 __imp_TlsAlloc
+SYMBOL=8200087c __imp__KeTlsFree
+SYMBOL=8200087c __imp_TlsFree
+SYMBOL=8204cc80 g_rgfltLsfReconLevel
+SYMBOL=8213301c ??_7MwyTrafficLightObjectDeleter@@6B@
+SYMBOL=8219009c ??_7MwyTrafficLightObjectDeleter_MainThread@@6B@
+SYMBOL=821900a4 ??_7MwyTrafficLightObjectDeleter_WorkerThread@@6B@
+SYMBOL=8237b2f8 _tls_used
+SYMBOL=826b82a8 ??1MwyTrafficLightObjectDeleter@@UAA@XZ
+SYMBOL=826b99c8 ??_GMwyTrafficLightObjectDeleter@@UAAPAXI@Z
+SYMBOL=826b99c8 ??_EMwyTrafficLightObjectDeleter@@UAAPAXI@Z
+SYMBOL=82996438 ??_GMwyTrafficLightObjectDeleter_MainThread@@UAAPAXI@Z
+SYMBOL=82996438 ??_EMwyTrafficLightObjectDeleter_MainThread@@UAAPAXI@Z
+SYMBOL=8299f650 ?DestroyMwyTrafficLightObject@MwyTrafficLightObjectDeleter_MainThread@@UAAXPAVLLightObject@@@Z
+SYMBOL=8299f660 ??0MwyTrafficLightObjectDeleter_WorkerThread@@QAA@XZ
+SYMBOL=8299f748 ??_GMwyTrafficLightObjectDeleter_WorkerThread@@UAAPAXI@Z
+SYMBOL=8299f748 ??_EMwyTrafficLightObjectDeleter_WorkerThread@@UAAPAXI@Z
+SYMBOL=8299f7b8 ??1MwyTrafficLightObjectDeleter_WorkerThread@@UAA@XZ
+SYMBOL=8299f8a0 ?ApplyChanges@MwyTrafficLightObjectDeleter_WorkerThread@@QAAXXZ
+SYMBOL=8299f960 ?DestroyMwyTrafficLightObject@MwyTrafficLightObjectDeleter_WorkerThread@@UAAXPAVLLightObject@@@Z
+SYMBOL=82bd9970 ?GetLSVDQueue@AVegasVehiclePawn@@AAAAAVULSVDQueue@@XZ
+SYMBOL=82bd9e48 ?StartLSVDDriving@AVegasVehiclePawn@@QAAXXZ
+SYMBOL=82c014e8 ?SetLSVDPath@CLSVDVehicleEntityInterface@@QAAXPAVUVegasHSVDResource_LSVDPath@@@Z
+SYMBOL=82cf4170 ?SetLSVDThrottle@UVegasHSVDBehavior_LSVD@@QAAXMH@Z
+SYMBOL=82cf44e8 ?SetLSVDSteering@UVegasHSVDBehavior_LSVD@@QAAHMHHH@Z
+SYMBOL=82e053a0 RtlSetLastError
+SYMBOL=82e053b8 RtlSetLastNTError
+SYMBOL=82e05b30 RtlSleep
+SYMBOL=82e080e0 RtlSizeHeap
+SYMBOL=82e744b0 ?GetThreadLocalData@D3DXShader@@YAPAVThreadLocalData@1@XZ
+SYMBOL=82e744d0 ?ThreadLocalDataBegin@D3DXShader@@YAJXZ
+SYMBOL=82e74628 ?ThreadLocalDataEnd@D3DXShader@@YAXXZ
+SYMBOL=82f05548 ioctlsocket
+SYMBOL=834fc6ec RtlSprintf
+SYMBOL=834fc89c KeTlsGetValue
+SYMBOL=834fc89c TlsGetValue
+SYMBOL=834fc8ac KeTlsSetValue
+SYMBOL=834fc8ac TlsSetValue
+SYMBOL=834fc8bc KeTlsAlloc
+SYMBOL=834fc8bc TlsAlloc
+SYMBOL=834fc8cc KeTlsFree
+SYMBOL=834fc8cc TlsFree
+SYMBOL=834fc92c NetDll_ioctlsocket
+SYMBOL=835e81d4 __tlsindex
+SYMBOL=836cac54 _tls_index
+SYMBOL=83743a00 _tls_start
+SYMBOL=83743a18 ?g_pMwyTrafficLightObjectDeleter@@3PAVMwyTrafficLightObjectDeleter@@A
+SYMBOL=83743a1c _tls_end
+R13=82435efc mtmsrd r13,1 FUNCTION=??0AllocationContext@FRingBuffer@@QAA@AAV1@I@Z
+ NEXT=82435f00 lwarx r10,0,r6
+ NEXT=82435f04 cmpw cr6,r10,r8
+ NEXT=82435f08 bne cr6,0x82435f1c
+R13=8243dfa8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243dfac lwarx r9,0,r4
+ NEXT=8243dfb0 add r8,r3,r9
+ NEXT=8243dfb4 stwcx. r8,0,r4
+R13=8243e01c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e020 lwarx r10,0,r7
+ NEXT=8243e024 add r9,r11,r10
+ NEXT=8243e028 stwcx. r9,0,r7
+R13=8243e31c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e320 lwarx r7,0,r24
+ NEXT=8243e324 add r6,r8,r7
+ NEXT=8243e328 stwcx. r6,0,r24
+R13=8243e388 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e38c lwarx r10,0,r11
+ NEXT=8243e390 add r9,r7,r10
+ NEXT=8243e394 stwcx. r9,0,r11
+R13=8243e404 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e408 lwarx r8,0,r28
+ NEXT=8243e40c add r7,r30,r8
+ NEXT=8243e410 stwcx. r7,0,r28
+R13=8243e430 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e434 lwarx r10,0,r7
+ NEXT=8243e438 add r9,r6,r10
+ NEXT=8243e43c stwcx. r9,0,r7
+R13=8243e5e8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e5ec lwarx r10,0,r8
+ NEXT=8243e5f0 add r9,r11,r10
+ NEXT=8243e5f4 stwcx. r9,0,r8
+R13=8243e784 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e788 lwarx r10,0,r8
+ NEXT=8243e78c add r9,r11,r10
+ NEXT=8243e790 stwcx. r9,0,r8
+R13=8243e7f4 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e7f8 lwarx r9,0,r7
+ NEXT=8243e7fc add r8,r10,r9
+ NEXT=8243e800 stwcx. r8,0,r7
+R13=8243e818 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e81c lwarx r4,0,r9
+ NEXT=8243e820 add r3,r11,r4
+ NEXT=8243e824 stwcx. r3,0,r9
+R13=8243e840 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e844 lwarx r10,0,r7
+ NEXT=8243e848 add r9,r11,r10
+ NEXT=8243e84c stwcx. r9,0,r7
+R13=8243e870 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243e874 lwarx r10,0,r8
+ NEXT=8243e878 add r9,r11,r10
+ NEXT=8243e87c stwcx. r9,0,r8
+R13=8243eeec mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243eef0 lwarx r11,0,r28
+ NEXT=8243eef4 add r10,r27,r11
+ NEXT=8243eef8 stwcx. r10,0,r28
+R13=8243f1ac mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8243f1b0 lwarx r11,0,r27
+ NEXT=8243f1b4 add r10,r26,r11
+ NEXT=8243f1b8 stwcx. r10,0,r27
+R13=8244c7cc lwz r11,0x0(r13) FUNCTION=?appInit@@YAXPB_WPAVFOutputDevice@@PAVFOutputDeviceConsole@@PAVFOutputDeviceError@@PAVFFeedbackContext@@PAVFFileManager@@PAVFCallbackEventObserver@@PAVFCallbackQueryDevice@@P6APAVFConfigCache@@XZ@Z
+ NEXT=8244c7d0 li r10,0x18
+ NEXT=8244c7d4 stwx r3,r10,r11
+ NEXT=8244c7d8 stw r23,0xc0(r31)
+R13=82459be4 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82459be8 lwarx r10,0,r11
+ NEXT=82459bec addi r10,r10,0x1
+ NEXT=82459bf0 stwcx. r10,0,r11
+R13=82588cb4 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82588cb8 lwarx r8,0,r27
+ NEXT=82588cbc addi r8,r8,0x1
+ NEXT=82588cc0 stwcx. r8,0,r27
+R13=8258bab0 mtmsrd r13,1 FUNCTION=Function_8258BA88
+ NEXT=8258bab4 lwarx r9,0,r7
+ NEXT=8258bab8 stwcx. r10,0,r7
+ NEXT=8258babc mtmsrd r8,1
+R13=8258baf4 mtmsrd r13,1 FUNCTION=Function_8258BA88
+ NEXT=8258baf8 lwarx r6,0,r11
+ NEXT=8258bafc stwcx. r4,0,r11
+ NEXT=8258bb00 mtmsrd r5,1
+R13=825947d4 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=825947d8 lwarx r10,0,r11
+ NEXT=825947dc subi r10,r10,0x1
+ NEXT=825947e0 stwcx. r10,0,r11
+R13=82594e5c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82594e60 lwarx r10,0,r8
+ NEXT=82594e64 addi r10,r10,0x1
+ NEXT=82594e68 stwcx. r10,0,r8
+R13=82594fb8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82594fbc lwarx r10,0,r11
+ NEXT=82594fc0 addi r10,r10,0x1
+ NEXT=82594fc4 stwcx. r10,0,r11
+R13=82594fdc mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82594fe0 lwarx r8,0,r11
+ NEXT=82594fe4 addi r8,r8,0x1
+ NEXT=82594fe8 stwcx. r8,0,r11
+R13=82595000 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82595004 lwarx r6,0,r11
+ NEXT=82595008 addi r6,r6,0x1
+ NEXT=8259500c stwcx. r6,0,r11
+R13=825951f8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=825951fc lwarx r10,0,r11
+ NEXT=82595200 subi r10,r10,0x1
+ NEXT=82595204 stwcx. r10,0,r11
+R13=825955d8 mtmsrd r13,1 FUNCTION=Function_82595560
+ NEXT=825955dc lwarx r9,0,r7
+ NEXT=825955e0 subi r9,r9,0x1
+ NEXT=825955e4 stwcx. r9,0,r7
+R13=82595774 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82595778 lwarx r10,0,r11
+ NEXT=8259577c subi r10,r10,0x1
+ NEXT=82595780 stwcx. r10,0,r11
+R13=82595880 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82595884 lwarx r7,0,r10
+ NEXT=82595888 addi r7,r7,0x1
+ NEXT=8259588c stwcx. r7,0,r10
+R13=8259594c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82595950 lwarx r9,0,r11
+ NEXT=82595954 subi r9,r9,0x1
+ NEXT=82595958 stwcx. r9,0,r11
+R13=82595ed8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82595edc lwarx r10,0,r8
+ NEXT=82595ee0 subi r10,r10,0x1
+ NEXT=82595ee4 stwcx. r10,0,r8
+R13=82598dfc mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82598e00 lwarx r10,0,r8
+ NEXT=82598e04 subi r10,r10,0x1
+ NEXT=82598e08 stwcx. r10,0,r8
+R13=82598f64 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82598f68 lwarx r9,0,r10
+ NEXT=82598f6c addi r9,r9,0x1
+ NEXT=82598f70 stwcx. r9,0,r10
+R13=82598f90 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82598f94 lwarx r5,0,r10
+ NEXT=82598f98 addi r5,r5,0x1
+ NEXT=82598f9c stwcx. r5,0,r10
+R13=82598fbc mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82598fc0 lwarx r9,0,r11
+ NEXT=82598fc4 addi r9,r9,0x1
+ NEXT=82598fc8 stwcx. r9,0,r11
+R13=82599208 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8259920c lwarx r9,0,r11
+ NEXT=82599210 subi r9,r9,0x1
+ NEXT=82599214 stwcx. r9,0,r11
+R13=825994b4 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=825994b8 lwarx r8,0,r5
+ NEXT=825994bc subi r8,r8,0x1
+ NEXT=825994c0 stwcx. r8,0,r5
+R13=8259962c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82599630 lwarx r7,0,r10
+ NEXT=82599634 addi r7,r7,0x1
+ NEXT=82599638 stwcx. r7,0,r10
+R13=82599968 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8259996c lwarx r10,0,r6
+ NEXT=82599970 subi r10,r10,0x1
+ NEXT=82599974 stwcx. r10,0,r6
+R13=825d0e78 lwz r10,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d0e7c li r9,0x8
+ NEXT=825d0e80 li r5,0x1
+ NEXT=825d0e84 lis r4,0x1
+R13=825d0f80 lwz r9,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d0f84 li r8,0x8
+ NEXT=825d0f88 or r4,r26,r26
+ NEXT=825d0f8c lwzx r3,r8,r9
+R13=825d1160 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=825d1164 lwarx r11,0,r29
+ NEXT=825d1168 stwcx. r26,0,r29
+ NEXT=825d116c mtmsrd r10,1
+R13=825d1b6c lwz r11,0x0(r13) FUNCTION=??_GhkpCdPointCollector@@UAAPAXI@Z
+ NEXT=825d1b70 li r10,0x8
+ NEXT=825d1b74 lwzx r11,r10,r11
+ NEXT=825d1b78 lwz r9,0x44(r11)
+R13=825d1dcc lwz r11,0x0(r13) FUNCTION=??_GHkExtendedMeshShapeInstance@@UAAPAXI@Z
+ NEXT=825d1dd0 li r10,0x8
+ NEXT=825d1dd4 li r6,0x28
+ NEXT=825d1dd8 lhz r5,0x4(r31)
+R13=825d1e3c lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d1e40 li r10,0x8
+ NEXT=825d1e44 li r6,0x28
+ NEXT=825d1e48 lhz r5,0x4(r30)
+R13=825d2afc lwz r30,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d2b00 li r29,0x8
+ NEXT=825d2b04 li r5,0x28
+ NEXT=825d2b08 lwz r27,0x14(r3)
+R13=825d2b84 lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d2b88 li r10,0x8
+ NEXT=825d2b8c li r5,0x28
+ NEXT=825d2b90 li r4,0x30
+R13=825d2cd4 lwz r30,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d2cd8 li r29,0x8
+ NEXT=825d2cdc li r5,0x28
+ NEXT=825d2ce0 li r4,0x70
+R13=825d2d5c lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d2d60 li r10,0x8
+ NEXT=825d2d64 li r5,0x28
+ NEXT=825d2d68 li r4,0x30
+R13=825d34b0 lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d34b4 li r10,0x8
+ NEXT=825d34b8 li r5,0x15
+ NEXT=825d34bc li r4,0x40
+R13=825d4948 lwz r3,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d494c lfs f12,0x84(r31)
+ NEXT=825d4950 fmuls f11,f13,f0
+ NEXT=825d4954 lfs f10,0x88(r31)
+R13=825d52c4 lwz r11,0x0(r13) FUNCTION=??_GhkpWorldCinfo@@UAAPAXI@Z
+ NEXT=825d52c8 li r10,0x8
+ NEXT=825d52cc li r6,0x16
+ NEXT=825d52d0 lhz r5,0x4(r31)
+R13=825d5e00 lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825d5e04 li r10,0x8
+ NEXT=825d5e08 li r5,0x15
+ NEXT=825d5e0c stw r30,0x50(r31)
+R13=825e0c40 lwz r11,0x0(r13) FUNCTION=<unowned>
+ NEXT=825e0c44 li r10,0x8
+ NEXT=825e0c48 li r5,0x28
+ NEXT=825e0c4c li r4,0x130
+R13=82618d04 mtmsrd r13,1 FUNCTION=?DoWork@FQueuedAnimTickWork@@UAAXXZ
+ NEXT=82618d08 lwarx r9,0,r7
+ NEXT=82618d0c stwcx. r10,0,r7
+ NEXT=82618d10 mtmsrd r8,1
+R13=82618d28 mtmsrd r13,1 FUNCTION=?DoWork@FQueuedAnimTickWork@@UAAXXZ
+ NEXT=82618d2c lwarx r9,0,r7
+ NEXT=82618d30 stwcx. r10,0,r7
+ NEXT=82618d34 mtmsrd r8,1
+R13=82618d84 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82618d88 lwarx r9,0,r7
+ NEXT=82618d8c stwcx. r10,0,r7
+ NEXT=82618d90 mtmsrd r8,1
+R13=82618f00 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82618f04 lwarx r10,0,r4
+ NEXT=82618f08 stwcx. r6,0,r4
+ NEXT=82618f0c mtmsrd r5,1
+R13=8261b64c mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=8261b650 lwarx r10,0,r8
+ NEXT=8261b654 stwcx. r11,0,r8
+ NEXT=8261b658 mtmsrd r9,1
+R13=826235d8 mtmsrd r13,1 FUNCTION=?UpdateStreamingStatus@USkeletalMesh@@UAAHXZ
+ NEXT=826235dc lwarx r11,0,r30
+ NEXT=826235e0 subi r11,r11,0x1
+ NEXT=826235e4 stwcx. r11,0,r30
+R13=826236bc mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=826236c0 lwarx r10,0,r11
+ NEXT=826236c4 addi r10,r10,0x1
+ NEXT=826236c8 stwcx. r10,0,r11
+R13=826236d8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=826236dc lwarx r8,0,r11
+ NEXT=826236e0 addi r8,r8,0x1
+ NEXT=826236e4 stwcx. r8,0,r11
+R13=826237f8 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=826237fc lwarx r8,0,r28
+ NEXT=82623800 addi r8,r8,0x1
+ NEXT=82623804 stwcx. r8,0,r28
+R13=82623814 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82623818 lwarx r5,0,r28
+ NEXT=8262381c addi r5,r5,0x1
+ NEXT=82623820 stwcx. r5,0,r28
+R13=82623a90 mtmsrd r13,1 FUNCTION=<unowned>
+ NEXT=82623a94 lwarx r11,0,r9
+ NEXT=82623a98 subi r11,r11,0x1
+ NEXT=82623a9c stwcx. r11,0,r9
+R13_INSTRUCTIONS=2485
+TLS_SYMBOL_MATCHES=56
+UNSAVED=false

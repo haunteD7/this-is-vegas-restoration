@@ -1,0 +1,28 @@
+# Local source and recovered data
+local/
+
+# Ghidra projects and packed programs
+*.gpr
+*.rep/
+*.gzf
+
+# Game and archive formats
+*.7z
+*.xxx
+*.xex
+*.exe
+*.pdb
+*.bik
+*.wav
+*.mp3
+
+# Generated and tool-specific files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Temporary exports
+*.tmp
+*.bak

@@ -1,0 +1,19 @@
+PDB/XDB: VegasGame-Retail.pdb
+PDB identity: ae02c89f-2e27-421d-a638-6c8218e1102b, 1, 20000404, PPC (Big Endian)
+PDB executable debug identity matched
+PDB/XEX relocation section shortened: 004382A4 -> 001BBDB4
+PDB/PE exact section matches: 20
+PDB public index entries: 118849
+PDB validated mapped public addresses: 118849
+PDB exact names already present: 232
+PDB starting native public symbol application
+PDB exact name not found at 82000778
+PDB exact name not found at 82000760
+PDB exact name not found at 82000a08
+PDB exact public name/address matches: 118846
+PDB exact public name/address nonmatches: 3
+PDB native public symbol application completed
+PDB elapsed: 75.29 seconds
+Metadata/type pass deferred until public-symbol audit
+PUBLIC_IMPORT_OK
+TRANSACTION_COMMITTED=true

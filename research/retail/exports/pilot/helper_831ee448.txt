@@ -1,0 +1,18 @@
+# Raw memory read through Ghidra MCP, 2026-12-28
+# Program: /VegasGame-Retail.exe; address 0x831EE448; length 32.
+831ee448: fb81ffd8 fba1ffe0 fbc1ffe8 fbe1fff0
+831ee458: 9181fff8 4e800020 e9c1ff68 e9e1ff70
+
+# Manual PowerPC big-endian decoding, NOT a modified Ghidra listing:
+831ee448  std r28,-0x28(r1)
+831ee44c  std r29,-0x20(r1)
+831ee450  std r30,-0x18(r1)
+831ee454  std r31,-0x10(r1)
+831ee458  stw r12,-0x8(r1)
+831ee45c  blr
+
+# Interpretation: register-save helper with shared suffix entry points.
+# It contains a normal return at +0x14, contrary to current noreturn metadata.
+# Do not interpret bytes at 831ee460 onward as part of this helper without
+# checking references and the next helper's full extent.
+# This identifies a local analysis defect, not a validated global repair.

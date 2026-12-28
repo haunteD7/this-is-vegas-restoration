@@ -1,0 +1,7 @@
+Read-only audit after both approved helper repairs and startup body recovery.
+Bodies are PDB-bounded reachable code, not entire PDB procedure spans.
+Not original buildable source; ABI and exception handling remain partly unverified.
+VERIFIED_HELPER_STATES=72
+DIRECT_BL_REFERENCES=25407
+STILL_TERMINATED_BL_CALLS=0
+EXPORTED=9

@@ -1,0 +1,6 @@
+TLS template annotation; no runtime r13 value or ordinary parameter was assigned.
+CHECKPOINT=/backup_before_tls_1798411638826/VegasGame-Retail.analyzed
+APPLYCHANGES_BEFORE=8 AFTER=188 PDB_SPAN=188 PRESERVED=0
+TLS_TEMPLATE=83743a00 LENGTH=28
+CODE_AND_TLS_BYTES_UNCHANGED=true
+TRANSACTION_COMMITTED=true

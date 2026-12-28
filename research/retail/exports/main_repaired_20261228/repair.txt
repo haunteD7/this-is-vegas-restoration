@@ -1,0 +1,5 @@
+PDB-bounded main chain repair. Existing other function bodies preserved. Signatures not inferred.
+CHECKPOINT=/backup_before_main_1798410411464/VegasGame-Retail.analyzed
+FUNCTION=824387d0 NAME=startup_824387D0 BODY_BYTES=820 PDB_SPAN=1340 PRESERVED=13 SEEDS=1 BLOCKED=0
+FUNCTION=82438de0 NAME=main BODY_BYTES=992 PDB_SPAN=1072 PRESERVED=2 SEEDS=1 BLOCKED=0
+TRANSACTION_COMMITTED=true

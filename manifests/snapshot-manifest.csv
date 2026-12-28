@@ -1,0 +1,6 @@
+path,id,program,source,status,notes
+local/snapshots/retail_checkpoint_20261228_005517/VegasGame-Retail.analyzed.gzf,2026-12-28-retail-baseline,VegasGame-Retail,unknown,historical,Original checkpoint; preserved legacy directory name
+local/snapshots/retail_after_engine_abi_20261228_0136/VegasGame-Retail.analyzed.gzf,2026-12-28-retail-abi-repair,VegasGame-Retail,vegas_recomp_2,superseded,Engine ABI repair snapshot
+local/snapshots/retail_after_appinit_global_20261228/VegasGame-Retail.analyzed.gzf,2026-12-28-retail-appinit-repair,VegasGame-Retail,vegas_recomp_2,superseded,appInit and GEngineLoop repair snapshot
+local/snapshots/retail_after_tls_20261228/VegasGame-Retail.analyzed.gzf,2026-12-28-retail-tls-audit,VegasGame-Retail,vegas_recomp_2,reviewed,Latest preserved TLS audit snapshot; verify after project reopen
+local/snapshots/legacy_vegas_ghidra_project/vegas.gpr,legacy-vegas-project,unknown,vegas,historical,Former Ghidra project retained for provenance

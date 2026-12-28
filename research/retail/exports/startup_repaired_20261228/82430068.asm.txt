@@ -1,0 +1,8 @@
+# Current function body after repair; machine bytes unchanged.
+82430068 3d608370  lis r11,-0x7c90
+8243006c 7c641b78  or r4,r3,r3
+82430070 806b5dc8  lwz r3,0x5dc8(r11)
+82430074 81430000  lwz r10,0x0(r3)
+82430078 812a0014  lwz r9,0x14(r10)
+8243007c 7d2903a6  mtspr CTR,r9
+82430080 4e800420  bctr

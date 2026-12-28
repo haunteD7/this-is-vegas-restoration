@@ -1,0 +1,16 @@
+Binary-facing prototype repair based on raw-pcode entry frontiers and call-site evidence. PDB names and return types preserved. Source-level class membership unchanged.
+CHECKPOINT=/backup_before_engine_abi_1798410873394/VegasGame-Retail.analyzed
+FUNCTION=82432148
+BEFORE=sdword __stdcall ?PreInit@FEngineLoop@@QAAHPB_W@Z(FEngineLoop__TPI_000520C3 * this_ptr, wchar16 * param_2)
+AFTER=sdword __stdcall ?PreInit@FEngineLoop@@QAAHPB_W@Z(wchar16 * command_line)
+PARAM=command_line STORAGE=r3:4
+FUNCTION=82432930
+BEFORE=sdword __stdcall ?Init@FEngineLoop@@QAAHXZ(FEngineLoop__TPI_000520C3 * this_ptr)
+AFTER=sdword __stdcall ?Init@FEngineLoop@@QAAHXZ(void)
+FUNCTION=82433d10
+BEFORE=void __stdcall ?Tick@FEngineLoop@@QAAXXZ(FEngineLoop__TPI_000520C3 * this_ptr)
+AFTER=void __stdcall ?Tick@FEngineLoop@@QAAXXZ(void)
+FUNCTION=82433538
+BEFORE=void __stdcall ?Exit@FEngineLoop@@QAAXXZ(FEngineLoop__TPI_000520C3 * this_ptr)
+AFTER=void __stdcall ?Exit@FEngineLoop@@QAAXXZ(void)
+TRANSACTION_COMMITTED=true
